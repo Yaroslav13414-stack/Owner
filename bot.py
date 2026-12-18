@@ -14,7 +14,7 @@ from aiogram.types import (
 
 TOKEN = "9014322457:AAFSdtX4YNwNeJUHovbtCEAd_VPtjsypM9o"
 ADMIN_IDS = {8376438497}
-SUPPORT_LINK = "https://t.me/your_support_username"
+SUPPORT_LINK = "https://t.me/kazashXX"
 REFERRAL_PERCENT = 10
 BANNER_PATH = "banner.jpg"
 
@@ -25,7 +25,7 @@ PLATFORMS = {
 
 REQUISITES_TEXT = (
     "💳 <b>Реквизиты для пополнения:</b>\n"
-    "• Карта / СБП / Кошелёк: <code>0000 0000 0000 0000</code>\n"
+    "• Карта / СБП / Кошелёк: <code>КАРТУ СКИНЬ</code>\n"
     "• Комментарий: укажи свой ID из профиля\n\n"
     "После оплаты нажми кнопку ниже и введи сумму."
 )
